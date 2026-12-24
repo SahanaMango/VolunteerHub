@@ -1,7 +1,4 @@
-# VolunteerHub
-*A ground-breaking innovative Project done and designed by Adya and Sahana!!!*
-
-# Volunteer App
+# VolunteerHub: the Groundbreaking Teen Volunteer App
 
 ## Overview
 
