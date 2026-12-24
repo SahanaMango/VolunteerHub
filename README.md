@@ -7,6 +7,11 @@
 
 Welcome to VolunteerHub! This platform is created for teens, by teens (but is open to anyone) for everyone who wants to make a positive impact through volunteering, or is just looking for something to do, perhaps even to *meet certain requirements* (N(J)HS, Sponsored Hours, Volunteering Requirements, etc.)! Our firsthand experiences with various volunteering opportunities have inspired us to develop an improved application that goes beyond what's already out there. Our goal is to make volunteering more accessible, engaging, and rewarding for everyone!!!
 
+View our pitch + demo video here:
+
+https://github.com/user-attachments/assets/d2a1d599-de43-4dcb-84b1-ea1afa51bb7a
+
+
 ## Purpose
 
 Our Volunteer App aims to connect volunteers with meaningful opportunities, making it easier to find, track, and enjoy volunteering experiences. We believe that volunteering should be a fulfilling and motivating activity, and that is exactly what we've set out and aim to do and make possible: our app is designed to support and enhance _your journey_ as a volunteer. 
