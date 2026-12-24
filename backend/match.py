@@ -8,7 +8,7 @@ from selenium.webdriver.support.ui import WebDriverWait
 from selenium.webdriver.support import expected_conditions as EC
 
 app = Flask(__name__)
-CORS(app)  # Enable CORS
+CORS(app)
 
 volunteer_opportunities = [
     {"location": "New York", "experience": "Young children", "categories": ["Helping children", "Healthcare"]},
