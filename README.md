@@ -1,6 +1,10 @@
 # VolunteerHub: the Teen Volunteer App
 
-## Overview
+A full-stack community service matching platform connecting high school volunteers with local service opportunities.
+
+_Recognized with a Certificate of Commendation in the 2024 Congressional App Challenge (TX-37)._
+
+## App Overview
 
 Welcome to VolunteerHub! This platform is created for teens, by teens (but is open to anyone) for everyone who wants to make a positive impact through volunteering, or is just looking for something to do, perhaps even to *meet certain requirements* (N(J)HS, Sponsored Hours, Volunteering Requirements, etc.)! Our firsthand experiences with various volunteering opportunities have inspired us to develop an improved application that goes beyond what's already out there. Our goal is to make volunteering more accessible, engaging, and rewarding for everyone!!!
 
