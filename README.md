@@ -1,4 +1,4 @@
-# VolunteerHub: the Groundbreaking Teen Volunteer App
+# VolunteerHub: the Teen Volunteer App
 
 ## Overview
 
